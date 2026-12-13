@@ -1,13 +1,13 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "url": "https://github.com/rizwanshamsi/sehat-updates/releases/download/v1.2/Sehat-1.2.apk",
+  "versionCode": 4,
+  "versionName": "1.3",
+  "url": "https://github.com/rizwanshamsi/sehat-updates/releases/download/v1.3/Sehat-1.3.apk",
   "notes": [
+    "Google Maps for walks and routes (dark and light)",
+    "Google sign-in with automatic backup to your own Google Drive",
+    "Restore everything after reinstalling",
     "Mi scale reads directly over Bluetooth, no Mi app needed",
     "Health Connect sync: steps, weight, walks from Google Fit, Strava and others",
-    "Walk waits for a strong GPS lock and no longer counts metres or calories while standing still",
-    "Back button goes to the previous screen; sheets close by dragging down",
-    "Adding water no longer makes the screen spin",
-    "Date of birth setup and in-app updates"
+    "Walk waits for a strong GPS lock and no longer counts metres or calories while standing still"
   ]
 }
